@@ -57,7 +57,7 @@ mkdir -p $(dirname ${ACTIVATE_SH})
 cat > ${ACTIVATE_SH} << EOF
 #!/bin/bash
 export CONDA_BACKUP_CONDOR_CONFIG="\${CONDOR_CONFIG:-empty}"
-export CONDOR_CONFIG="/opt/anaconda1anaconda2anaconda3/${CONDOR_CONFIG_LOCATION}"
+export CONDOR_CONFIG="${PREFIX}/${CONDOR_CONFIG_LOCATION}"
 EOF
 
 # deactivate.sh
