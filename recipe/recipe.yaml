@@ -44,14 +44,12 @@ source:
     - patches/0006-osx-use-pre-installed-openssl-libraries.patch
     # don't rewrite libs on macos
     - patches/0007-osx-don-t-run-macosx_rewrite_libs.patch
-    # use local env python in cli tools
-    - patches/0008-python-use-conda-placeholder-shebang.patch
     # revert htcondor/htcondor@3be7e2f
-    - patches/0009-Revert-HTCONDOR-1768-IOMasterPort-is-now-known-as-IO.patch
+    - patches/0008-Revert-HTCONDOR-1768-IOMasterPort-is-now-known-as-IO.patch
     # fix issue cross-compiling python bindings
-    - patches/0010-python-fix-cross-compiling-configuration.patch
+    - patches/0009-python-fix-cross-compiling-configuration.patch
     # revert htcondor/htcondor@90b5a42
-    - patches/0011-Revert-HTCONDOR-1146-force-mac-build-to-always-use-u.patch
+    - patches/0010-Revert-HTCONDOR-1146-force-mac-build-to-always-use-u.patch
 
 build:
   number: 0

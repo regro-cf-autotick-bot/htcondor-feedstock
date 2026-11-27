@@ -5,6 +5,16 @@ set -ex
 # get common configuration
 . "${RECIPE_DIR}/common.sh"
 
+# point python script shebangs at the python in the install prefix,
+# rattler-build then relocates ${PREFIX} when the package is installed;
+_shebang_re='^#!(/usr/bin/python3|@Python3_EXECUTABLE@)$'
+grep -rlE "${_shebang_re}" "${SRC_DIR}/src" --exclude-dir=condor_tests | while read -r _script; do
+  if head -n 1 "${_script}" | grep -qE "${_shebang_re}"; then
+    sed -i.orig "1s,^.*\$,#!${PREFIX}/bin/python," "${_script}"
+    rm -f "${_script}.orig"
+  fi
+done
+
 # create build directory
 _builddir="_build"
 rm -rf ${_builddir}
