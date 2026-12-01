@@ -57,6 +57,7 @@ mv ${PREFIX}/share/man/man1/classads.7 ${PREFIX}/share/man/man7/
 CONDOR_CONFIG_DIR="etc/condor"
 CONDOR_CONFIG_LOCATION="${CONDOR_CONFIG_DIR}/condor_config"
 mkdir -p ${PREFIX}/${CONDOR_CONFIG_DIR}
+sed 's|@PREFIX@|'"${PREFIX}"'|g' ${RECIPE_DIR}/condor_config.in > ${RECIPE_DIR}/condor_config
 install -m 0644 ${RECIPE_DIR}/condor_config ${PREFIX}/${CONDOR_CONFIG_LOCATION}
 
 # -- create activate/deactivate scripts
