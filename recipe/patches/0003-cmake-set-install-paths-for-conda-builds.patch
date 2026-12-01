@@ -1,7 +1,7 @@
 From fcde7efbc16590e42b52947357f9cfefa8e382a0 Mon Sep 17 00:00:00 2001
 From: Duncan Macleod <duncan.macleod@ligo.org>
 Date: Fri, 14 Jan 2022 11:35:24 +0000
-Subject: [PATCH 03/11] cmake: set install paths for conda builds
+Subject: [PATCH 03/12] cmake: set install paths for conda builds
 
 ---
  build/cmake/CondorPackageConfig.cmake | 12 ++++++------

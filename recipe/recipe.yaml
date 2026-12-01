@@ -53,6 +53,8 @@ source:
     # rename exception globals out of CPython's reserved Py namespace (keeps abi3audit happy)
     # see https://opensciencegrid.atlassian.net/browse/HTCONDOR-4123
     - patches/0011-python-don-t-use-the-reserved-Py-prefix-for-exceptio.patch
+    # respect CMAKE_BUILD_TYPE given on command line
+    - patches/0012-build-respect-CMAKE_BUILD_TYPE-set-on-command-line.patch
 
 build:
   number: 0
