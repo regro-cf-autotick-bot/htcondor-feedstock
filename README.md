@@ -7,7 +7,7 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/htcondor-feedst
 About htcondor
 --------------
 
-Home: http://htcondor.org/
+Home: https://htcondor.org/
 
 Package license: Apache-2.0
 
@@ -26,11 +26,10 @@ chooses when and where to run the jobs based upon a policy, carefully
 monitors their progress, and ultimately informs the user upon
 completion.
 
-
 About htcondor-classads
 -----------------------
 
-Home: http://htcondor.org/
+Home: https://htcondor.org/
 
 Package license: Apache-2.0
 
@@ -59,11 +58,10 @@ that evaluates to true in the context of the other ad. Classad
 matching is used by the HTCondor central manager to determine the
 compatibility of jobs and workstations where they may be run.
 
-
 About libcondor_utils
 ---------------------
 
-Home: http://htcondor.org/
+Home: https://htcondor.org/
 
 Package license: Apache-2.0
 
@@ -78,7 +76,7 @@ Just the HTCondor libcondor_utils shared object library.
 About python-htcondor
 ---------------------
 
-Home: http://htcondor.org/
+Home: https://htcondor.org/
 
 Package license: Apache-2.0
 
@@ -92,7 +90,6 @@ The HTCondor Python bindings aim to expose a high-quality,
 Pythonic interface to the HTCondor client libraries. They utilize
 the same C++ libraries as HTCondor itself, meaning they have
 nearly the same behavior as the command line tools.
-
 
 Current build status
 ====================
