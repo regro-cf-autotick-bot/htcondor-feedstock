@@ -200,17 +200,22 @@ outputs:
       run_exports: false
     build:
       files:
-        - bin/condor*
-        - bin/*gahp
+        - bin/*
+        - etc/bash_completion.d/condor
         - etc/condor/**
         - etc/init.d/condor*
         - etc/examples/condor
         - etc/examples/condor/**
         - etc/conda/*activate.d/*_condor.sh
+        - include/chirp_client.h
+        - include/condor_event.h
+        - include/file_lock.h
+        - include/read_user_log.h
         - lib/Condor*.class
         - lib/*.jar
         - lib/libcondorapi*
         - lib/libchirp*
+        - lib/libgetpwnam*
         - libexec/condor/**
         - share/man/man1/condor*.1
     requirements:
