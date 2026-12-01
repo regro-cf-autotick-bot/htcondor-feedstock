@@ -144,7 +144,6 @@ Current release info
 | --- | --- | --- | --- |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-htcondor-green.svg)](https://anaconda.org/conda-forge/htcondor) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/htcondor.svg)](https://anaconda.org/conda-forge/htcondor) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/htcondor.svg)](https://anaconda.org/conda-forge/htcondor) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/htcondor.svg)](https://anaconda.org/conda-forge/htcondor) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-htcondor--classads-green.svg)](https://anaconda.org/conda-forge/htcondor-classads) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/htcondor-classads.svg)](https://anaconda.org/conda-forge/htcondor-classads) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/htcondor-classads.svg)](https://anaconda.org/conda-forge/htcondor-classads) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/htcondor-classads.svg)](https://anaconda.org/conda-forge/htcondor-classads) |
-| [![Conda Recipe](https://img.shields.io/badge/recipe-htcondor--cli-green.svg)](https://anaconda.org/conda-forge/htcondor-cli) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/htcondor-cli.svg)](https://anaconda.org/conda-forge/htcondor-cli) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/htcondor-cli.svg)](https://anaconda.org/conda-forge/htcondor-cli) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/htcondor-cli.svg)](https://anaconda.org/conda-forge/htcondor-cli) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-htcondor--utils-green.svg)](https://anaconda.org/conda-forge/htcondor-utils) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/htcondor-utils.svg)](https://anaconda.org/conda-forge/htcondor-utils) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/htcondor-utils.svg)](https://anaconda.org/conda-forge/htcondor-utils) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/htcondor-utils.svg)](https://anaconda.org/conda-forge/htcondor-utils) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-libcondor__utils-green.svg)](https://anaconda.org/conda-forge/libcondor_utils) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/libcondor_utils.svg)](https://anaconda.org/conda-forge/libcondor_utils) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/libcondor_utils.svg)](https://anaconda.org/conda-forge/libcondor_utils) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/libcondor_utils.svg)](https://anaconda.org/conda-forge/libcondor_utils) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-python--htcondor-green.svg)](https://anaconda.org/conda-forge/python-htcondor) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/python-htcondor.svg)](https://anaconda.org/conda-forge/python-htcondor) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/python-htcondor.svg)](https://anaconda.org/conda-forge/python-htcondor) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/python-htcondor.svg)](https://anaconda.org/conda-forge/python-htcondor) |
@@ -166,7 +165,7 @@ How to use
 <summary>With conda</summary>
 
 ```
-conda install htcondor htcondor-classads htcondor-cli htcondor-utils libcondor_utils python-htcondor
+conda install htcondor htcondor-classads htcondor-utils libcondor_utils python-htcondor
 ```
 
 </details>
@@ -175,7 +174,7 @@ conda install htcondor htcondor-classads htcondor-cli htcondor-utils libcondor_u
 <summary>With mamba</summary>
 
 ```
-mamba install htcondor htcondor-classads htcondor-cli htcondor-utils libcondor_utils python-htcondor
+mamba install htcondor htcondor-classads htcondor-utils libcondor_utils python-htcondor
 ```
 
 </details>
@@ -185,9 +184,9 @@ mamba install htcondor htcondor-classads htcondor-cli htcondor-utils libcondor_u
 
 ```
 # for adding to your local project
-pixi add htcondor htcondor-classads htcondor-cli htcondor-utils libcondor_utils python-htcondor
+pixi add htcondor htcondor-classads htcondor-utils libcondor_utils python-htcondor
 # for installing globally
-pixi global install htcondor htcondor-classads htcondor-cli htcondor-utils libcondor_utils python-htcondor
+pixi global install htcondor htcondor-classads htcondor-utils libcondor_utils python-htcondor
 ```
 
 </details>
