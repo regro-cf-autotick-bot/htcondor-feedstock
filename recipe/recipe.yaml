@@ -79,8 +79,6 @@ outputs:
         - perl >=5
         - pkg-config
         - sphinx
-        - if: osx
-          then: llvm-openmp
       host:
         - krb5
         - libcurl
@@ -91,6 +89,7 @@ outputs:
         - scitokens-cpp
         - if: linux
           then:
+            - libgomp
             - libuuid
             - munge
         - if: osx
@@ -156,8 +155,6 @@ outputs:
         - ${{ compiler('c') }}
         - ${{ stdlib('c') }}
         - ${{ compiler('cxx') }}
-        - if: osx
-          then: llvm-openmp
       host:
         - ${{ pin_subpackage('htcondor-classads', exact=True) }}
         - krb5
@@ -179,8 +176,6 @@ outputs:
         - openssl
         - pcre2
         - scitokens-cpp
-        - if: osx
-          then: llvm-openmp
         - if: linux
           then: munge
       run_exports:
