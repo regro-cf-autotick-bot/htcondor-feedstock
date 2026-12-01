@@ -1,7 +1,7 @@
 From d5dbdb8199e2e8608e4f3ef53a53bba06184dcb6 Mon Sep 17 00:00:00 2001
 From: Duncan Macleod <duncan.macleod@ligo.org>
 Date: Fri, 14 Jan 2022 11:50:32 +0000
-Subject: [PATCH 05/12] python: link against libcondor_utils as external
+Subject: [PATCH 05/13] python: link against libcondor_utils as external
 
 don't use the CMake target, so that we don't have to rebuild libcondor_utils when building the Python bindings
 ---

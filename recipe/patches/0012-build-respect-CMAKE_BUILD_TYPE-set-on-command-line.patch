@@ -1,7 +1,7 @@
 From 816357a7591a61ab737bd261d05480c8f8aae629 Mon Sep 17 00:00:00 2001
 From: Duncan Macleod <macleoddm@cardiff.ac.uk>
 Date: Tue, 1 Dec 2026 16:34:37 +0000
-Subject: [PATCH 12/12] build: respect CMAKE_BUILD_TYPE set on command-line
+Subject: [PATCH 12/13] build: respect CMAKE_BUILD_TYPE set on command-line
 
 ---
  build/cmake/CondorConfigure.cmake | 2 +-

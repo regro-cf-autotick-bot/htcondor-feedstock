@@ -55,6 +55,8 @@ source:
     - patches/0011-python-don-t-use-the-reserved-Py-prefix-for-exceptio.patch
     # respect CMAKE_BUILD_TYPE given on command line
     - patches/0012-build-respect-CMAKE_BUILD_TYPE-set-on-command-line.patch
+    # declare bin/htcondor as a Python console script
+    - patches/0013-python-declare-htcondor-CLI-as-an-entry-point.patch
 
 build:
   number: 0
@@ -261,6 +263,8 @@ outputs:
       skip:
         - is_abi3 and not is_python_min
       python:
+        entry_points:
+          - "htcondor = htcondor_cli.cli:main"
         version_independent: ${{ is_abi3 }}
     requirements:
       build:
@@ -343,44 +347,6 @@ outputs:
         nearly the same behavior as the command line tools.
 
   - package:
-      name: htcondor-cli
-    build:
-      script: build-htcondor-cli
-      skip:
-        # pins python-htcondor exactly, so follows its (abi3) build matrix
-        - is_abi3 and not is_python_min
-      python:
-        version_independent: ${{ is_abi3 }}
-    requirements:
-      build:
-        # extras for cross-compilation
-        - if: build_platform != target_platform
-          then:
-            - cross-python_${{ target_platform }}
-            - python
-      host:
-        - python
-      run:
-        - python
-        - ${{ pin_subpackage('python-htcondor', exact=True) }}
-    tests:
-      - python:
-          imports:
-            - htcondor_cli
-          pip_check: true
-          # test against the oldest and newest supported Python
-          python_version:
-            - if: is_abi3
-              then: ${{ python_min }}.*
-            - "*"
-      - requirements:
-          run:
-            - pip
-        script:
-          - python -m pip show htcondor-cli
-          - htcondor --help
-
-  - package:
       name: htcondor
     build:
       skip:
@@ -394,7 +360,6 @@ outputs:
       run:
         - python
         - ${{ pin_subpackage('htcondor-classads', exact=True) }}
-        - ${{ pin_subpackage('htcondor-cli', exact=True) }}
         - ${{ pin_subpackage('htcondor-utils', exact=True) }}
         - ${{ pin_subpackage('libcondor_utils', exact=True) }}
         - ${{ pin_subpackage('python-htcondor', exact=True) }}

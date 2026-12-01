@@ -5,10 +5,9 @@ set -eux
 . "${RECIPE_DIR}/common.sh"
 
 # create build directory
-_builddir="_build${PY_VER}"
-rm -rf ${_builddir}
-mkdir -pv ${_builddir}
-pushd ${_builddir}
+BUILD_DIR="_build${PY_VER}"
+rm -rf "${BUILD_DIR}"
+mkdir -p "${BUILD_DIR}"
 
 # if cross-compiling, hardcode the SOABI to help CMake
 if [ "${build_platform}" != "${target_platform}" ]; then
@@ -17,6 +16,7 @@ if [ "${build_platform}" != "${target_platform}" ]; then
 fi
 
 # configure
+cd "${BUILD_DIR}"
 cmake \
   ${SRC_DIR} \
   ${HTCONDOR_CMAKE_ARGS} \

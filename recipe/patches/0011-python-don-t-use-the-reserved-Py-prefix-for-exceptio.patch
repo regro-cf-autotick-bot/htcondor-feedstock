@@ -1,7 +1,7 @@
 From 3956f6a11355ec80e9d774cca81ffb75fb829492 Mon Sep 17 00:00:00 2001
 From: Duncan Macleod <macleoddm@cardiff.ac.uk>
 Date: Tue, 1 Dec 2026 13:51:37 +0000
-Subject: [PATCH 11/12] python: don't use the reserved Py prefix for exception
+Subject: [PATCH 11/13] python: don't use the reserved Py prefix for exception
  globals
 
 Rename the module-level globals holding the custom exception types:

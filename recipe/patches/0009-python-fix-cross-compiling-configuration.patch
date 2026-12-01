@@ -1,7 +1,7 @@
 From 42bffd018295a24a77d8eeb67686010a2f2e32b8 Mon Sep 17 00:00:00 2001
 From: Duncan Macleod <duncan.macleod@ligo.org>
 Date: Thu, 15 Feb 2024 18:19:08 +0000
-Subject: [PATCH 09/12] python: fix cross compiling configuration
+Subject: [PATCH 09/13] python: fix cross compiling configuration
 
 when cross-compiling attempting to get Interpreter and Development variables at the same time doesn't work
 ---
